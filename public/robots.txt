@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nasadclaw.cz/sitemap.xml
+
+# LLM-friendly site index for AI search engines (ChatGPT, Perplexity, etc.)
+# https://nasadclaw.cz/llms.txt

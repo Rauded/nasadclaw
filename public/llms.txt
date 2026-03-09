@@ -1,0 +1,76 @@
+# NasadClaw
+
+> Professional AI assistant deployment and management services for Czech and Slovak businesses. We install and maintain OpenClaw AI agents on your own hardware with security from day one.
+
+NasadClaw provides white-glove installation of OpenClaw AI assistants for executive teams (4-50+ employees) in Prague, Brno, and Bratislava. Our services include remote deployment, in-person setup, and managed care subscriptions.
+
+## What is OpenClaw?
+
+OpenClaw is an open-source AI assistant that runs locally on your own hardware. It can:
+- Sort and draft email responses
+- Schedule meetings and manage calendars
+- Automate workflows across 50+ integrations (Gmail, Slack, Notion, etc.)
+- Process documents and data without sending them to external servers
+
+Key benefit: Your data stays on your hardware, never leaving your premises.
+
+## Services
+
+### Getting Started (One-time)
+- **Remote Deployment** (4,900 CZK): Remote AI agent installation with security hardening and 14-day intensive support
+- **In-Person Setup** (7,490 CZK): On-site installation in Prague, Brno, or Bratislava with full security configuration
+- **Additional Agent** (+7,900 CZK): Add another AI agent for CEO, EA, Sales, or Finance roles
+
+### Managed Care (Monthly Subscriptions)
+- **Care Standard** (2,490 CZK/month): Up to 2 agents, monitoring, support, 2 hours/month - Most Popular
+- **Care Plus** (4,990 CZK/month): Up to 5 agents, priority support, monthly review, 6 hours/month
+- **Care Enterprise** (9,990 CZK/month): SLA, corporate standards, audit logs, security reviews
+
+## Frequently Asked Questions
+
+### How long does setup take?
+Expect 5-8 hours total for most teams, especially when deploying multiple agents. Launch happens the same day, typically during one or two sessions.
+
+### Is OpenClaw secure?
+No AI system is 100% secure. OpenClaw has access to your email and calendar. We configure it to pass security audits: audit logs, access controls, security according to the official guide.
+
+### What access do you need during setup?
+Temporary access to the device/network and accounts you're connecting (email, calendar, messaging). We use the principle of least privilege and recommend rotating credentials after launch.
+
+### Do you deploy multiple agents?
+Yes - this is a common case for teams with 4-50 employees. We help decide which roles need their own agent versus shared workflows.
+
+### What support do you offer after setup?
+Every customer gets a dedicated Slack channel for direct support. Implementation includes 14 days of intensive support. For ongoing monitoring, updates, and support, you'll need a Managed Care plan.
+
+## What is Collison Install?
+
+Our business model is based on the "Collison Install" - a Y Combinator startup tactic where we come to you personally and set everything up on the spot. No follow-up emails, no onboarding documents. Just done.
+
+Patrick and John Collison (Stripe founders) would say "give me your laptop" and set up Stripe on the spot. We do the same with OpenClaw.
+
+## Articles
+
+- [Co je OpenClaw?](/clanky/co-je-openclaw): Guide to the open-source AI assistant that runs on your own hardware
+- [Bezpecnost AI agentu](/clanky/bezpecnost-ai-agentu): How to properly secure an AI assistant in a corporate environment
+- [Proc lokalni AI?](/clanky/proc-lokalni-ai): Advantages of running AI assistants on your own hardware vs cloud solutions
+- [Integrace s nastroji](/clanky/integrace-s-nastroji): How OpenClaw integrates with Gmail, Slack, Notion, and other applications
+- [AI pro CEO](/clanky/ai-pro-ceo): How an AI assistant can help executives be more productive
+
+## Service Areas
+
+- Prague (Praha), Czech Republic
+- Brno, Czech Republic
+- Bratislava, Slovakia
+- Remote deployment available worldwide
+
+## Legal
+
+- [Obchodni podminky](/podminky): Terms of Service
+- [Ochrana udaju](/ochrana-udaju): Privacy Policy
+
+## Contact
+
+- Email: info@nasadclaw.cz
+- Book a consultation: https://cal.eu/eduardhv/nasadclaw
+- Website: https://nasadclaw.cz
